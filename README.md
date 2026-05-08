@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ FraudGuard — Real-Time Fraud Detection & Decision Support System
 
 > A production-style fraud analyst workstation built with XGBoost, SHAP explainability, and a business cost optimization framework — going beyond accuracy metrics to model real financial impact.
@@ -149,3 +150,7 @@ streamlit run app.py
 
 **Samuel Were** — Howard University, BBA Computer Information Systems & Finance  
 [LinkedIn](https://linkedin.com/in/samuel-were-68ba8430a) | [Email](mailto:samwere2023@gmail.com)
+=======
+# fraudguard
+uilt a fraud detection analyst workstation with XGBoost, SHAP explainability, and a business cost optimization framework and deployed live via Streamlit.
+>>>>>>> bfbaab53fca0851d70ffbfbb0f3f5b99087abdeb

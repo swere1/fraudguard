@@ -85,6 +85,12 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+import os
+if not os.path.exists("models/xgb_model.pkl"):
+    os.makedirs("data", exist_ok=True)
+    os.makedirs("models", exist_ok=True)
+    exec(open("generate_data.py").read())
+    exec(open("train_model.py").read())
 @st.cache_resource
 def load_artifacts():
     model    = pickle.load(open("models/xgb_model.pkl", "rb"))
